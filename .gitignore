@@ -1,0 +1,17 @@
+# 生产源目录（构建脚本 / 成品 / 图片 / 备份）—— 不进 git，避免误提交
+# 只对外发布 index.html / README.md / LICENSE（由 publish_pages.py 管理）
+gaokao_guide/
+
+# 本地备份文件
+*.bak
+*.bak-*
+
+# 版本记录仅保留在本地，不再随仓库发布（用户已手动删除线上）
+CHANGELOG.md
+
+# 系统 / 编辑器临时
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
